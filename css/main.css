@@ -1054,6 +1054,7 @@ body:has(.editorial-trigger:hover)::before {
 
     .mobile-menu-content {
         width: 100%;
+        min-height: 100%;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -1073,23 +1074,48 @@ body:has(.editorial-trigger:hover)::before {
         text-transform: uppercase;
         text-decoration: none;
         letter-spacing: 1.5px;
+        transition: var(--tm);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        width: 100%;
     }
 
+    .mobile-nav-link .icon-triangle {
+        width: 27px;
+        height: 28px;
+        transition: transform 0.3s ease;
+    }
+
+    /* Editorial Smooth Toggle */
     .mobile-dropdown.active .mobile-nav-link {
         font-size: 24px;
         letter-spacing: 2px;
     }
 
+    .mobile-dropdown.active .icon-triangle {
+        transform: rotate(180deg);
+    }
+
     .mobile-submenu {
         margin-top: 1rem;
-        display: none;
+        display: flex;
         flex-direction: column;
         gap: 0.8rem;
         align-items: center;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.5s ease-in-out, opacity 0.3s ease;
+        list-style: none;
+        padding: 0;
     }
 
     .mobile-submenu.active {
-        display: flex;
+        max-height: 500px;
+        opacity: 1;
     }
 
     .mobile-submenu a {
@@ -1099,13 +1125,20 @@ body:has(.editorial-trigger:hover)::before {
     }
 
     .mobile-menu-footer {
-        margin-top: 4rem;
-        padding-bottom: 4rem;
+        margin-top: auto;
+        padding-bottom: 2rem;
+        display: flex;
+        justify-content: center;
+        width: 100%;
     }
 
     .mobile-brand-logo {
-        max-width: 100px;
-        opacity: 0.3;
+        width: 377.02px !important;
+        height: 39px !important;
+        object-fit: contain;
+        opacity: 1;
+        filter: brightness(0);
+        /* Pure #000000 */
     }
 
     .sticky-property {
