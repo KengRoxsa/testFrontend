@@ -46,9 +46,8 @@ function toggleLanguage(newLang) {
     const currentElem = document.getElementById('language-current');
     const optionsElem = document.getElementById('language-options');
     const currentLang = currentElem.textContent.trim();
-    currentElem.innerHTML = `${newLang} <i data-lucide="chevron-down" class="icon-sm"></i>`;
+    currentElem.innerHTML = `${newLang} <svg class="icon-triangle" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>`;
     optionsElem.innerHTML = `<li><a href="#" onclick="toggleLanguage('${currentLang}')">${currentLang}</a></li>`;
-    lucide.createIcons();
 }
 
 function switchFaqTab(tabId) {
