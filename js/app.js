@@ -50,6 +50,21 @@ function toggleLanguage(newLang) {
     optionsElem.innerHTML = `<li><a href="#" onclick="toggleLanguage('${currentLang}')">${currentLang}</a></li>`;
 }
 
+function toggleMobileMenu() {
+    const hamburger = document.getElementById('hamburger-menu');
+    const overlay = document.getElementById('mobile-menu-overlay');
+    hamburger.classList.toggle('active');
+    overlay.classList.toggle('active');
+    document.body.classList.toggle('no-scroll', overlay.classList.contains('active'));
+}
+
+function toggleMobileEditorial() {
+    const dropdown = document.querySelector('.mobile-dropdown');
+    const subMenu = document.getElementById('mobile-editorial-menu');
+    dropdown.classList.toggle('active');
+    subMenu.classList.toggle('active');
+}
+
 function switchFaqTab(tabId) {
     document.querySelectorAll('.faq-tab').forEach(t => t.classList.toggle('active', t.getAttribute('onclick').includes(tabId)));
     const container = document.getElementById('faq-content');

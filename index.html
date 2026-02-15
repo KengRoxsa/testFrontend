@@ -39,6 +39,11 @@
                 </div>
             </div>
 
+            <div class="hamburger-menu" id="hamburger-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+            </div>
+
             <div class="nav-center">
                 <a href="#" class="nav-link active">WOMEN</a>
                 <a href="#" class="nav-link">COLLECTIONS</a>
@@ -65,6 +70,37 @@
                 </div>
             </div>
         </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+            <div class="mobile-menu-content">
+                <nav class="mobile-nav">
+                    <a href="#" class="mobile-nav-link">WOMEN</a>
+                    <a href="#" class="mobile-nav-link">COLLECTION</a>
+                    <div class="mobile-dropdown">
+                        <a href="javascript:void(0)" class="mobile-nav-link" onclick="toggleMobileEditorial()">
+                            EDITORIAL <svg class="icon-triangle" viewBox="0 0 24 24">
+                                <path d="M7 10l5 5 5-5z" />
+                            </svg>
+                        </a>
+                        <ul class="mobile-submenu" id="mobile-editorial-menu">
+                            <li><a href="#">A.S.C</a></li>
+                            <li><a href="#">BAZAAR</a></li>
+                            <li><a href="#">ELLE</a></li>
+                            <li><a href="#">GQ</a></li>
+                            <li><a href="#">L'OFFICIEL THAILAND</a></li>
+                            <li><a href="#">NUMÉRO</a></li>
+                            <li><a href="#">VOGUE</a></li>
+                        </ul>
+                    </div>
+                    <a href="#" class="mobile-nav-link">NEWS</a>
+                    <a href="#" class="mobile-nav-link">STORIES</a>
+                </nav>
+                <div class="mobile-menu-footer">
+                    <img src="media/mlogo1.png" alt="PLAIMANAS Brand" class="mobile-brand-logo">
+                </div>
+            </div>
+        </div>
 
         <main class="content">
             <section id="hero" class="hero-section">
