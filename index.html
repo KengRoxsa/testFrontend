@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAIMANAS</title>
+    <!-- Google Fonts: Hanken Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Sticky Image with Mix-Blend-Mode Moved to Root Level -->
+        <div class="sticky-property">
+            <img src="media/logo.png" alt="PLAIMANAS Logo">
+        </div>
+
+        <nav class="nav-bar">
+            <div class="nav-left">
+                <div class="nav-item dropdown-trigger">
+                    <div class="selector" id="language-current">
+                        TH - THB <i data-lucide="chevron-down" class="icon-sm"></i>
+                    </div>
+                    <div class="dropdown-menu mini">
+                        <ul id="language-options">
+                            <li><a href="#" onclick="toggleLanguage('US - USD')">US - USD</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-center">
+                <a href="#" class="nav-link active">WOMEN</a>
+                <a href="#" class="nav-link">COLLECTIONS</a>
+                <div class="nav-item editorial-trigger dropdown-trigger">
+                    <a href="#" class="nav-link">EDITORIAL</a>
+                    <div class="dropdown-menu dark">
+                        <!-- <h3>EDITORIAL</h3> -->
+                        <ul>
+                            <li><a href="#">A.S.C</a></li>
+                            <li><a href="#">BAZAAR</a></li>
+                            <li><a href="#">ELLE</a></li>
+                            <li><a href="#">GQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="nav-link">NEWS</a>
+                <a href="#" class="nav-link">STORIES</a>
+            </div>
+
+            <div class="nav-right">
+                <a href="#" class="nav-link">SIGN IN</a>
+                <div class="cart-icon">
+                    <i data-lucide="shopping-bag"></i>
+                </div>
+            </div>
+        </nav>
+
+        <main class="content">
+            <section id="hero" class="hero-section">
+                <!-- Video Mockup -->
+                <div class="video-container">
+                    <video autoplay muted loop playsinline class="video-asset">
+                        <source src="media/mockup_video576.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </section>
+
+            <!-- Intro Section (Logo2 + Text) -->
+            <section class="intro-section">
+                <div class="intro-content">
+                    <div class="intro-image-wrapper">
+                        <img src="media/logo2.png" alt="Logo 2" class="intro-logo">
+                    </div>
+                    <h2 class="intro-title">Sed egestas, nibh a condimentum imperdiet</h2>
+                    <p class="intro-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Bestseller Section -->
+            <section class="bestseller-section">
+                <!-- Wrapper for Video and Sticky Overlay -->
+                <!-- The wrapper needs to be relative to contain the sticky element's travel distance if we want it to stop at bottom -->
+                <!-- But wait, sticky stops at parent bottom. So if we want it to scroll WITH the video and stop at bottom of video... -->
+                <!-- The video sets the height. -->
+                <div class="bestseller-wrapper">
+                    <video autoplay muted loop playsinline class="bestseller-video">
+                        <source src="media/vid2.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="bestseller-overlay-container">
+                        <img src="media/bs2.png" alt="Bestseller" class="bestseller-sticky-img">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bestseller Text Section (Below video) -->
+            <section class="bestseller-text-section">
+                <div class="bestseller-text-content">
+                    <h2 class="bestseller-footer-title">Sed egestas, nibh a condimentum imperdiet</h2>
+                    <p class="bestseller-footer-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl non rhoncus commodo,
+                        turpis
+                        elit ultricies justo, vitae molestie quam justo ut lacus. Proin vitae
+                    </p>
+                </div>
+            </section>
+
+            <!-- Collection Section -->
+            <section class="collection-section">
+                <div class="collection-layout">
+                    <!-- Top Row: Full width, hover effect -->
+                    <a href="#" class="collection-item top">
+                        <img src="media/col1.png" alt="Collection 1 Normal" class="img-normal">
+                        <img src="media/col1-hover.png" alt="Collection 1 Hover" class="img-hover">
+                    </a>
+
+                    <!-- Bottom Row: Two columns -->
+                    <div class="collection-row-bottom">
+                        <a href="#" class="collection-item bottom">
+                            <img src="media/col2.png" alt="Collection 2">
+                        </a>
+                        <a href="#" class="collection-item bottom">
+                            <img src="media/col3.png" alt="Collection 3">
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Scrolling Text Section -->
+            <section class="scrolling-text-section">
+                <div class="marquee-container">
+                    <div class="marquee-wrapper">
+                        <img src="media/nts2.png" alt="Scrolling Text">
+                        <img src="media/nts2.png" alt="Scrolling Text">
+                        <img src="media/nts2.png" alt="Scrolling Text">
+                        <img src="media/nts2.png" alt="Scrolling Text">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Info Cards Section -->
+            <section class="info-cards-section">
+                <div class="info-cards-container">
+                    <div class="info-card">
+                        <h3>WORLDWIDE SHIPPING</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed egestas, nibh a condimentum
+                            imperdiet, velit elit ultricies justo, vitae molestie quam justo ut lacus.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>CUSTOMER SERVICE</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed egestas, nibh a condimentum
+                            imperdiet, velit elit ultricies justo, vitae molestie quam justo ut lacus.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>SECURE PAYMENT</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed egestas, nibh a condimentum
+                            imperdiet, velit elit ultricies justo, vitae molestie quam justo ut lacus.</p>
+                    </div>
+                </div>
+            </section>
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <div class="faq-container">
+                    <h2 class="faq-title">FREQUENTLY ASKED QUESTIONS</h2>
+                    <p class="faq-subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare, nisl
+                        non rhoncus commodo.</p>
+
+                    <div class="faq-tabs">
+                        <button class="faq-tab" onclick="switchFaqTab('orders')">ORDERS</button>
+                        <button class="faq-tab" onclick="switchFaqTab('shipping')">SHIPPING</button>
+                        <button class="faq-tab active" onclick="switchFaqTab('returns')">RETURNS & EXCHANGES</button>
+                        <button class="faq-tab" onclick="switchFaqTab('sizing')">SIZING & PRODUCTS</button>
+                    </div>
+
+                    <div class="faq-accordion" id="faq-content">
+                        <!-- Dynamic Content Injected by JS -->
+                    </div>
+                </div>
+            </section>
+            <!-- Inquiry Section -->
+            <section class="inquiry-section">
+                <div class="inquiry-container">
+                    <div class="inquiry-left">
+                        <h2 class="inquiry-headline">MAKE AN<br>INQUIRY</h2>
+                        <p class="inquiry-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ornare,
+                            nisl non rhoncus commodo.</p>
+                    </div>
+                    <div class="inquiry-right">
+                        <form class="inquiry-form">
+                            <!-- Location Radios -->
+                            <div class="form-radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="location" value="onsite" checked>
+                                    <span class="radio-custom"></span>
+                                    <span>Onsite</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="location" value="hybrid">
+                                    <span class="radio-custom"></span>
+                                    <span>Hybrid</span>
+                                </label>
+                            </div>
+
+                            <!-- Inputs Row 1 -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" placeholder="Full name*">
+                                </div>
+                                <div class="form-group has-label">
+                                    <label>Email*</label>
+                                    <input type="email" value="Plaimanas@gmail.com">
+                                </div>
+                            </div>
+
+                            <!-- Inputs Row 2 -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="tel" placeholder="Phone Number*">
+                                </div>
+                                <div class="form-group select-wrapper">
+                                    <select>
+                                        <option disabled selected>Select Subject*</option>
+                                        <option>Subject 1</option>
+                                        <option>Subject 2</option>
+                                    </select>
+                                    <i data-lucide="chevron-down"></i>
+                                </div>
+                            </div>
+
+                            <!-- Terms -->
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="terms">
+                                <label for="terms">I agree to all terms & conditions</label>
+                            </div>
+
+                            <!-- Submit -->
+                            <button type="submit" class="inquiry-send-btn">SEND</button>
+                        </form>
+                    </div>
+                </div>
+                <a href="#hero" class="homepage-btn">HOMEPAGE</a>
+            </section>
+            <footer class="site-footer">
+                <div class="footer-container">
+                    <div class="footer-grid">
+                        <div class="footer-col">
+                            <h3>ABOUT</h3>
+                            <ul>
+                                <li><a href="#">Women</a></li>
+                                <li><a href="#">Collections</a></li>
+                                <li><a href="#">Editorial</a></li>
+                                <li><a href="#">Stories</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col">
+                            <h3>HELP</h3>
+                            <ul>
+                                <li><a href="#">Payment Notification</a></li>
+                                <li><a href="#">Customer Service</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col">
+                            <h3>SOCIAL</h3>
+                            <ul>
+                                <li><a href="#">Instagram</a></li>
+                                <li><a href="#">Facebook</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col">
+                            <h3>LEGAL</h3>
+                            <ul>
+                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Cookies Policy</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col newsletter">
+                            <h3>NEWSLETTER</h3>
+                            <div class="newsletter-form">
+                                <input type="email" placeholder="Email">
+                                <button type="submit">SUBSCRIBE</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>©PLAIMANAS</p>
+                        <p>Web by ::*</p>
+                    </div>
+                </div>
+            </footer>
+            <script src="js/store.js"></script>
+            <script src="js/app.js"></script>
+            <script>
+                // Initialize Lucide icons
+                lucide.createIcons();
+            </script>
+</body>
+
+</html>
