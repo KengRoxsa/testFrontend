@@ -303,6 +303,11 @@ body:has(.editorial-trigger:hover)::before {
     z-index: 12;
     pointer-events: none;
     mix-blend-mode: difference;
+    transition: width 0.5s ease;
+}
+
+.sticky-property.shrink {
+    width: 309.35px;
 }
 
 .sticky-property img {

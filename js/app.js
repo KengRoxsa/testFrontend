@@ -6,6 +6,17 @@
 document.addEventListener('DOMContentLoaded', () => {
     switchFaqTab('returns');
     console.log("App ready");
+
+    // Spacebar to shrink logo
+    window.addEventListener('keydown', (e) => {
+        if (e.code === 'Space') {
+            e.preventDefault(); // Prevent page scrolling
+            const logo = document.querySelector('.sticky-property');
+            if (logo) {
+                logo.classList.toggle('shrink');
+            }
+        }
+    });
 });
 
 const faqData = {
