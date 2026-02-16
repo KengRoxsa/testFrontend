@@ -498,6 +498,10 @@ body:has(.editorial-trigger:hover)::before {
     animation: marquee 20s linear infinite;
 }
 
+.mobile-marquee {
+    display: none;
+}
+
 .marquee-wrapper img {
     height: auto;
     max-height: 60px;
@@ -990,13 +994,16 @@ body:has(.editorial-trigger:hover)::before {
     #app {
         max-width: 390px !important;
         margin: 0 auto !important;
-        overflow-x: hidden !important;
     }
 
     .nav-bar {
         padding: 0 1.5rem !important;
         justify-content: space-between !important;
         display: flex !important;
+        position: sticky !important;
+        top: 0 !important;
+        background: #fff !important;
+        z-index: 10000 !important;
     }
 
     .nav-center {
@@ -1142,19 +1149,20 @@ body:has(.editorial-trigger:hover)::before {
     }
 
     .sticky-property {
-        position: absolute !important;
-        top: 64px !important;
-        left: 0 !important;
-        transform: none !important;
-        width: 100% !important;
+        position: fixed !important;
+        top: 80px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: 95% !important;
         display: flex !important;
         justify-content: center !important;
-        z-index: 100 !important;
-        margin-top: 10px !important;
+        z-index: 12 !important;
+        pointer-events: none;
+        mix-blend-mode: difference;
     }
 
     .sticky-property img {
-        max-width: 300px;
+        max-width: 377.02px;
     }
 
     .hero-section {
@@ -1270,6 +1278,10 @@ body:has(.editorial-trigger:hover)::before {
         object-fit: cover;
     }
 
+    .collection-item.top img[src*="col1.png"] {
+        content: url('../media/mcol1.png');
+    }
+
     .collection-row-bottom {
         display: flex !important;
         /* Force row layout over tablet column layout */
@@ -1290,22 +1302,77 @@ body:has(.editorial-trigger:hover)::before {
         object-fit: cover;
     }
 
+    .collection-item.bottom img[src*="col2.png"] {
+        content: url('../media/mcol2.png');
+    }
+
+    .collection-item.bottom img[src*="col3.png"] {
+        content: url('../media/mcol3.png');
+    }
+
     /* Marquee Mobile */
     .scrolling-text-section {
-        padding: 2rem 0;
+        padding: 0;
+        background: #000;
+        height: 85px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .desktop-marquee {
+        display: none !important;
+    }
+
+    .mobile-marquee {
+        display: flex !important;
+        gap: 40px;
+        align-items: center;
+        animation-duration: 8s;
+        /* Even faster scroll on mobile */
+    }
+
+    .mobile-marquee img {
+        flex-shrink: 0;
+        width: auto;
+        max-height: none !important;
+    }
+
+    .mobile-marquee img[src*="v1"] {
+        width: auto;
+        height: auto;
+    }
+
+    .mobile-marquee img.flipped {
+        transform: scaleX(-1);
+    }
+
+    .mobile-marquee img[src*="na"],
+    .mobile-marquee img[src*="bs"] {
+        width: auto;
+        height: 17px;
     }
 
     /* Info Cards Mobile */
     .info-cards-section {
-        padding: 4rem 1.5rem;
+        padding: 6rem 1.5rem;
     }
 
     .info-cards-container {
-        gap: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        width: 346px;
+        height: 384px;
+        margin: 0 auto;
+        gap: 0;
     }
 
     .info-card {
         width: 100%;
+        min-height: auto;
+        height: auto;
         text-align: left;
         align-items: flex-start;
     }
@@ -1334,13 +1401,14 @@ body:has(.editorial-trigger:hover)::before {
 
     .faq-tabs {
         flex-direction: column;
+        align-items: center;
         gap: 0.8rem;
         margin-bottom: 2rem;
     }
 
     .faq-tab {
-        width: 100%;
-        padding: 0.8rem 1rem;
+        width: fit-content;
+        padding: 0.8rem 1.5rem;
         font-size: 14px;
         text-align: center;
     }
@@ -1397,10 +1465,13 @@ body:has(.editorial-trigger:hover)::before {
         font-size: 14px;
     }
 
-    .form-group.has-label label,
+    .form-group.has-label label {
+        font-size: 10px;
+    }
+
     .form-group input::placeholder,
     .form-group select::placeholder {
-        font-size: 10px;
+        font-size: 14px;
     }
 
     .radio-label {
@@ -1432,10 +1503,10 @@ body:has(.editorial-trigger:hover)::before {
     }
 
     .footer-bottom {
-        flex-direction: column;
+        flex-direction: row;
+        justify-content: space-between;
         align-items: center;
-        gap: 1rem;
-        padding-top: 3rem;
+        padding: 3rem 1.5rem 0;
     }
 
 
