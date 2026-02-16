@@ -83,13 +83,16 @@ function switchFaqTab(tabId) {
 
 function toggleFaqItem(el) {
     const ans = el.nextElementSibling;
-    const isShowing = ans.classList.toggle('show');
     const icon = el.querySelector('.faq-icon');
-    icon.classList.toggle('active', isShowing);
 
-    if (isShowing) {
-        ans.style.maxHeight = ans.scrollHeight + "px";
-    } else {
+    // Check if it's currently showing
+    if (ans.classList.contains('show')) {
+        ans.classList.remove('show');
+        icon.classList.remove('active');
         ans.style.maxHeight = null;
+    } else {
+        ans.classList.add('show');
+        icon.classList.add('active');
+        ans.style.maxHeight = ans.scrollHeight + "px";
     }
 }

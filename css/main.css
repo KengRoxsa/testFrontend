@@ -975,13 +975,22 @@ body:has(.editorial-trigger:hover)::before {
     padding-bottom: 0.5rem;
 }
 
+@media (min-width: 391px) and (max-width: 1048px) {
+    #app {
+        width: 1048px !important;
+        margin: 0 auto !important;
+        position: relative;
+    }
+}
+
 @media (max-width: 1024px) {
     .nav-center {
         gap: 1.5rem;
     }
 }
 
-@media (max-width: 768px) {
+/* Stacking only for mobile */
+@media (max-width: 390px) {
 
     .collection-row-bottom,
     .info-cards-container {
@@ -1514,4 +1523,11 @@ body:has(.editorial-trigger:hover)::before {
     }
 
 
+}
+
+@media (max-width: 363px) {
+    #app {
+        width: 346px !important;
+        margin: 0 auto !important;
+    }
 }
