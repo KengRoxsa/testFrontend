@@ -1006,6 +1006,10 @@ body:has(.editorial-trigger:hover)::before {
         z-index: 10000 !important;
     }
 
+    .nav-right {
+        gap: 0.8rem !important;
+    }
+
     .nav-center {
         display: none !important;
     }
@@ -1023,7 +1027,7 @@ body:has(.editorial-trigger:hover)::before {
 
     .hamburger-menu span {
         display: block;
-        width: 100%;
+        width: 85%;
         height: 1px;
         background-color: #000;
         transition: var(--tm);
